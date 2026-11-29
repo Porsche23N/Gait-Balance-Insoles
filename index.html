@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gait &amp; Balance Insoles — แผ่นรองรองเท้าอัจฉริยะ</title>
+<meta name="description" content="แผ่นรองรองเท้าอัจฉริยะตรวจวัดแรงกด การลงน้ำหนัก และการทรงตัวแบบเรียลไทม์">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap">
+<style>
+:root{--bg:oklch(.977 .006 230);--fg:oklch(.27 .055 240);--card:oklch(.995 .002 230);--pri:oklch(.33 .07 240);--pri-fg:oklch(.98 .005 230);--sec:oklch(.935 .014 230);--mut:oklch(.5 .035 240);--bd:oklch(.89 .016 235);--cu:oklch(.68 .13 62);--cu-fg:oklch(.99 .005 80);--grid:oklch(.33 .07 240/6%);--r:14px}
+*{box-sizing:border-box;margin:0;border-color:var(--bd)}
+html{scroll-behavior:smooth}
+body{font-family:"IBM Plex Sans Thai",system-ui,sans-serif;background:var(--bg);color:var(--fg);-webkit-font-smoothing:antialiased;line-height:1.5}
+.bp{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+ul,ol{list-style:none;padding:0}
+.mono{font-family:"IBM Plex Mono",monospace}.pix{font-family:Silkscreen,"IBM Plex Mono",monospace}
+.cu{color:var(--cu)}.mut{color:var(--mut)}
+.wrap{max-width:1152px;margin:0 auto}
+i[data-lucide],svg.lucide{width:1em;height:1em;vertical-align:-.125em}
+/* nav */
+nav{position:sticky;top:0;z-index:40;border-bottom:1px solid color-mix(in oklab,var(--bd) 60%,transparent);background:color-mix(in oklab,var(--bg) 80%,transparent);backdrop-filter:blur(12px)}
+nav .in{display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
+nav .links{display:none;gap:28px;font-size:14px;font-weight:500;color:var(--mut)}
+nav .links a:hover{color:var(--fg)}
+@media(min-width:768px){nav .links{display:flex}}
+.logo{font-size:14px;font-weight:700;color:var(--pri);letter-spacing:.03em}
+.pill{border:1px solid color-mix(in oklab,var(--pri) 20%,transparent);background:var(--card);border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--pri)}
+.pill:hover{background:var(--sec)}
+/* hero */
+header.hero{padding:56px 20px 64px;text-align:center;overflow:hidden}
+.tag{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--bd);background:color-mix(in oklab,var(--card) 70%,transparent);border-radius:99px;padding:4px 12px;font-size:12px;color:var(--mut)}
+h1{margin-top:24px;font-size:2.6rem;line-height:.95;font-weight:700;color:var(--pri)}
+@media(min-width:640px){h1{font-size:3.75rem}}@media(min-width:768px){h1{font-size:4.5rem}header.hero{padding-top:80px}}
+.sub{max-width:672px;margin:20px auto 0;font-size:18px;font-weight:500;opacity:.8}
+.stage{max-width:672px;margin:24px auto 0}
+.stage .box{position:relative;width:100%;aspect-ratio:4/3}
+@media(min-width:640px){.stage .box{aspect-ratio:2/1}}@media(min-width:768px){.stage{margin-top:8px}}
+.stage .hit{position:absolute;inset:0;overflow:hidden;border-radius:24px}
+.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;transform:scale(1.3);transition:transform .7s}
+.stage .hit:hover video{transform:scale(1.38)}
+.dot{position:absolute;left:50%;top:50%;width:56px;height:56px;transform:translate(-50%,-50%);display:grid;place-items:center}
+.dot b{position:absolute;inset:0;border-radius:50%;background:color-mix(in oklab,var(--cu) 40%,transparent);animation:ping 1.6s cubic-bezier(0,0,.2,1) infinite}
+.dot s{position:absolute;inset:8px;border-radius:50%;background:color-mix(in oklab,var(--cu) 25%,transparent)}
+.dot u{position:relative;width:16px;height:16px;border-radius:50%;border:2px solid var(--bg);background:var(--cu);box-shadow:0 4px 10px #0003}
+@keyframes ping{75%,100%{transform:scale(2);opacity:0}}
+.cta{margin-top:8px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+.btn{display:inline-flex;gap:8px;align-items:center;background:var(--pri);color:var(--pri-fg);border-radius:99px;padding:12px 24px;font-size:14px;font-weight:600;box-shadow:0 10px 20px color-mix(in oklab,var(--pri) 20%,transparent);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.specs{max-width:768px;margin:40px auto 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.specs li{border:1px solid var(--bd);background:var(--card);border-radius:6px;padding:6px 12px;font-size:12px;color:var(--mut)}
+/* sections */
+section{padding:80px 20px;scroll-margin-top:64px}
+.sh{display:flex;justify-content:space-between;border-bottom:1px solid var(--bd);padding-bottom:20px;margin-bottom:40px}
+.sh p{font-size:12px;text-transform:uppercase;letter-spacing:.3em}
+.sh h2{margin-top:8px;font-size:1.9rem;font-weight:700}@media(min-width:768px){.sh h2{font-size:2.25rem}}
+.card{border:1px solid var(--bd);background:var(--card);border-radius:16px;padding:24px;transition:box-shadow .2s}
+.hov:hover{box-shadow:0 10px 25px #0001}
+.g2{display:grid;gap:16px}.g3{display:grid;gap:16px}
+@media(min-width:768px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+.ico{display:grid;place-items:center;flex:none;background:var(--pri);color:var(--pri-fg)}
+/* flow */
+.flowbox{border:1px solid var(--bd);background:var(--card);border-radius:24px;padding:20px 8px;box-shadow:0 1px 2px #0001}
+@media(min-width:640px){.flowbox{padding:24px}}@media(min-width:1024px){.flowbox{padding:40px}}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}@media(min-width:640px){.flow{gap:16px}}
+.flow li{position:relative;display:flex;flex-direction:column}
+.fc{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:12px;border:1px solid var(--bd);background:var(--bg);border-radius:16px;padding:16px 4px;text-align:center;overflow-wrap:anywhere}
+.fc .ico{width:28px;height:28px;border-radius:8px;font-size:16px}
+.fc .n{font-size:9px}.fc .t{font-size:9px;font-weight:600;line-height:1.3}.fc .s{margin-top:4px;font-size:8px;color:var(--mut)}.fc .th{margin-top:4px;font-size:9px;opacity:.7}
+.flow .arr{position:absolute;right:-8px;top:50%;transform:translateY(-50%);z-index:10;color:var(--cu);font-size:12px}
+@media(min-width:640px){.fc{padding:20px 8px;gap:16px}.fc .ico{width:40px;height:40px;border-radius:12px;font-size:20px}.fc .n{font-size:11px}.fc .t{font-size:14px}.fc .s{font-size:11px}.fc .th{font-size:12px}.flow .arr{right:-16px;font-size:16px}}
+@media(min-width:1024px){.fc{padding:20px}.fc .ico{width:48px;height:48px;font-size:24px}.fc .t{font-size:16px}.fc .s{font-size:12px}.fc .th{font-size:14px}.flow .arr{font-size:20px}}
+.pw{margin-top:12px;display:flex;flex-direction:column;align-items:center}
+.pw>i{margin-bottom:8px;font-size:20px;color:var(--cu)}
+.pwc{display:flex;align-items:center;gap:14px;border:1px dashed color-mix(in oklab,var(--cu) 60%,transparent);background:var(--bg);border-radius:16px;padding:12px 20px}
+.pwc .ico{width:48px;height:48px;border-radius:12px;font-size:24px;background:var(--cu);color:var(--cu-fg)}
+/* steps */
+.steps{position:relative;border-left:2px dashed color-mix(in oklab,var(--pri) 20%,transparent);padding-left:40px;display:grid;gap:16px}
+.steps li{position:relative}
+.steps .num{position:absolute;left:-58px;top:16px;width:36px;height:36px;border-radius:50%;font-size:14px;font-weight:600;box-shadow:0 0 0 4px var(--bg)}
+.steps h3,.team h3{font-size:18px;font-weight:600}
+.steps p{margin-top:4px;opacity:.75}
+.app li{margin-top:20px}.app b{font-weight:500}.app span{display:block;margin-top:4px;font-size:14px;opacity:.7}
+.team{max-width:672px;margin:0 auto;display:grid;gap:12px}
+.team li{display:flex;align-items:center;gap:16px}.team .ico{width:40px;height:40px;border-radius:50%;font-size:14px;font-weight:600}
+footer{border-top:1px solid var(--bd);background:var(--pri);color:var(--pri-fg);padding:32px 20px}
+footer .in{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:14px;max-width:1152px;margin:0 auto;text-align:center}
+@media(min-width:768px){footer .in{flex-direction:row;justify-content:space-between}}
+/* exploded view */
+#ev{position:fixed;inset:0;z-index:50;overflow-y:auto;background-color:var(--bg);opacity:0;transition:opacity .5s;display:none}
+#ev.show{opacity:1}
+#ev .top{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 20px}
+#ev .top h2{font-size:18px;font-weight:600}@media(min-width:768px){#ev .top{padding:16px 40px}#ev .top h2{font-size:24px}}
+#ev .top p{font-size:12px;text-transform:uppercase;letter-spacing:.25em}
+.xb{width:40px;height:40px;border-radius:50%;background:var(--pri);color:var(--pri-fg);display:grid;place-items:center;font-size:20px;transition:transform .2s}.xb:hover{transform:scale(1.05)}
+.out{border:1px solid var(--bd);background:var(--card);border-radius:99px;padding:8px 16px;font-size:14px;font-weight:500}.out:hover{background:var(--sec)}
+#sw{padding:0 12px 24px}@media(min-width:768px){#sw{padding:0 24px 24px}}
+#st{position:relative;margin:0 auto;container-type:inline-size}
+#st .ly{position:absolute;inset:0;transition:transform 1.1s cubic-bezier(.2,.8,.2,1),opacity 1.1s,filter 1.1s}
+#st .ly img{position:absolute;user-select:none}
+#st svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:20}
+#st path{fill:none;stroke:color-mix(in oklab,var(--pri) 60%,transparent);stroke-dasharray:1;transition:stroke-dashoffset .7s ease-out,stroke .7s,stroke-width .7s}
+#st path.on{stroke:var(--cu)}
+.mk{position:absolute;z-index:30;transform:translate(-50%,-50%) scale(0);opacity:0;pointer-events:none;transition:all .5s}
+.mk.vis{transform:translate(-50%,-50%) scale(1);opacity:1;pointer-events:auto}
+.mk .p{position:relative;display:grid;place-items:center;width:16px;height:16px}
+.mk .p b{position:absolute;inset:0;border-radius:50%;background:color-mix(in oklab,var(--cu) 50%,transparent);animation:ping 1.6s cubic-bezier(0,0,.2,1) infinite}
+.mk .p s{width:10px;height:10px;border-radius:50%;border:2px solid var(--bg);background:var(--cu);box-shadow:0 1px 3px #0004}
+.mk .nm{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:2px solid var(--bg);background:var(--pri);color:var(--pri-fg);font-size:11px;font-weight:600;box-shadow:0 3px 8px #0003}
+.mk.on .nm{background:var(--cu);color:var(--cu-fg)}
+.lab{position:absolute;z-index:30;transform:translateY(-50%);border-radius:8px;padding:.5cqw .8cqw;opacity:0;pointer-events:none;transition:all .5s}
+.lab.l{text-align:right;margin-left:-12px}.lab.r{text-align:left;margin-left:12px}
+.lab.vis{opacity:1;pointer-events:auto;margin-left:0}
+.lab.on{background:var(--card);box-shadow:0 10px 25px #0002}
+.lab .a{font-size:.9cqw;font-weight:500;color:var(--mut)}.lab.on .a{color:var(--cu)}
+.lab .b{display:block;font-size:1.35cqw;font-weight:600;line-height:1.2}
+.lab .c{display:block;font-size:1cqw;color:var(--mut);line-height:1.35}
+.lab .d{display:block;overflow:hidden;font-size:.95cqw;line-height:1.35;opacity:0;max-height:0;transition:all .3s}.lab.on .d{margin-top:4px;opacity:.8;max-height:80px}
+.cmp .a{font-size:2.6cqw}.cmp .b{font-size:3.6cqw}.cmp .c,.cmp .d{display:none!important}
+.hint{margin-top:12px;text-align:center;font-size:14px;color:var(--mut)}
+#det{max-width:768px;margin:0 auto;padding:0 20px;scroll-margin-top:8.5rem}
+#det .card{padding:20px;box-shadow:0 1px 2px #0001}
+#det .card .row{display:flex;justify-content:space-between;gap:16px}
+#det .xs{width:36px;height:36px;flex:none;border:1px solid var(--bd);border-radius:50%;color:var(--mut)}#det .xs:hover{background:var(--sec)}
+.ext{max-width:896px;margin:0 auto;padding:40px 20px 48px}
+.ext ul{margin-top:16px;display:grid;gap:12px}@media(min-width:768px){.ext ul{grid-template-columns:1fr 1fr}}
+.ext li{padding:20px}.ext img{display:block;margin:16px auto 0;max-height:22rem;width:auto;max-width:100%;border:1px solid var(--bd);border-radius:12px;box-shadow:0 1px 3px #0002;object-fit:contain}
+</style>
+</head>
+<body class="bp">
+<nav><div class="in wrap">
+  <a href="#top" class="logo pix">GAIT&amp;BALANCE</a>
+  <div class="links">
+    <a href="#system">ระบบทำงาน</a><a href="#purpose">จุดประสงค์</a><a href="#howto">วิธีใช้งาน</a><a href="#applications">การนำไปใช้งาน</a><a href="#team">สมาชิก</a>
+  </div>
+  <button class="pill" data-open>ส่วนประกอบ</button>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="wrap" style="max-width:1024px">
+    <p class="tag mono"><i data-lucide="sparkles" class="cu"></i>Smart Insole Innovation</p>
+    <h1 class="pix">GAIT &amp; BALANCE<br>INSOLES</h1>
+    <p class="sub">แผ่นรองรองเท้าอัจฉริยะตรวจวัดการลงน้ำหนักและการทรงตัว</p>
+  </div>
+  <div class="stage">
+    <div class="box"><button class="hit" data-open aria-label="แตะที่แผ่นรองเพื่อดูส่วนประกอบภายใน">
+      <video src="insole/insole_rotate.mp4" poster="insole/insole_poster.jpg" autoplay muted loop playsinline></video>
+      <span class="dot"><b></b><s></s><u></u></span>
+    </button></div>
+    <div class="cta">
+      <button class="btn" data-open><i data-lucide="layers"></i>ดูส่วนประกอบภายใน</button>
+      <p class="mut" style="font-size:14px"><i data-lucide="mouse-pointer-click"></i> แตะที่แผ่นรองเพื่อกางชิ้นส่วน</p>
+    </div>
+  </div>
+  <ul class="specs mono"><li>FSR / Piezo</li><li>ESP32-C3</li><li>BLE 5.0</li><li>Wireless Charging</li></ul>
+</header>
+
+<section id="system"><div class="wrap">
+  <div class="sh"><div><p class="mono cu">System Architecture</p><h2>หลักการทำงานของระบบ</h2></div></div>
+  <div class="flowbox">
+    <ol class="flow" id="flow"></ol>
+    <div class="pw"><i data-lucide="arrow-up"></i>
+      <div class="pwc"><span class="ico"><i data-lucide="battery-charging"></i></span>
+        <div><p style="font-weight:600">Power Supply</p><p class="mut" style="font-size:12px">(Wireless Charging &amp; Battery)</p><p style="font-size:14px;opacity:.7">จ่ายไฟให้วงจรควบคุม</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="purpose"><div class="wrap">
+  <div class="sh"><div><p class="mono cu">Objectives</p><h2>จุดประสงค์</h2></div></div>
+  <div class="g2" id="purposes"></div>
+</div></section>
+
+<section id="howto"><div class="wrap">
+  <div class="sh"><div><p class="mono cu">How to use</p><h2>วิธีการใช้งาน</h2></div></div>
+  <ol class="steps" id="steps"></ol>
+</div></section>
+
+<section id="applications"><div class="wrap">
+  <div class="sh"><div><p class="mono cu">Applications</p><h2>การนำไปใช้งาน</h2></div></div>
+  <div class="g3" id="apps"></div>
+</div></section>
+
+<section id="team" style="padding-bottom:96px"><div class="wrap" style="max-width:672px">
+  <div class="sh"><div><p class="mono cu">Team</p><h2>รายชื่อสมาชิก</h2></div></div>
+  <ol class="team" id="teamlist"></ol>
+</div></section>
+
+<footer><div class="in"><span class="pix">GAIT &amp; BALANCE INSOLES</span><span style="opacity:.8">แผ่นรองรองเท้าอัจฉริยะตรวจวัดการลงน้ำหนักและการทรงตัว</span></div></footer>
+
+<div id="ev" class="bp" role="dialog" aria-modal="true" aria-label="ส่วนประกอบภายในแผ่นรองรองเท้า">
+  <div class="top"><div><p class="mono cu">Exploded view</p><h2>ส่วนประกอบภายในแผ่นรองรองเท้า</h2></div>
+    <div style="display:flex;gap:8px;align-items:center"><button class="out" id="tog">กางชิ้นส่วน</button><button class="xb" id="cls" aria-label="ปิด"><i data-lucide="x"></i></button></div></div>
+  <div id="sw"><div id="st"></div><p class="hint">แตะเลข 01–08 หรือชื่อส่วน เพื่อดูรายละเอียดเพิ่มเติม</p></div>
+  <div id="det"></div>
+  <div class="ext"><p class="mono cu" style="font-size:12px;text-transform:uppercase;letter-spacing:.25em">Connected system</p>
+    <h3 style="margin-top:4px;font-size:18px;font-weight:600">ส่วนที่ทำงานร่วมกับแผ่นรอง</h3><ul id="extl"></ul></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+const FLOW=[["footprints","Pressure Sensors","FSR / Piezoelectric","เซ็นเซอร์วัดแรงกด"],["audio-waveform","Signal Conditioning","Op-Amp & Filter","ปรับและกรองสัญญาณ"],["cpu","Microcontroller","ESP32-C3 / MCU","ประมวลผล"],["bluetooth","Bluetooth Low Energy","BLE","ส่งข้อมูลไร้สาย"],["smartphone","Smartphone App & Cloud","Real-time Alert","แสดงผลและแจ้งเตือน"]];
+const PURPOSES=["เพื่อพัฒนาแผ่นรองรองเท้าอัจฉริยะสำหรับตรวจวัดแรงกดและการกระจายน้ำหนักฝ่าเท้าแบบเรียลไทม์","เพื่อประเมินสมดุลการลงน้ำหนัก วิเคราะห์รูปแบบการเดินและการทรงตัว","เพื่อเฝ้าระวังและแจ้งเตือนความผิดปกติที่เสี่ยงต่อการหกล้ม โดยเฉพาะในผู้สูงอายุ","เพื่อสนับสนุนการติดตามและประเมินผลการฟื้นฟูสมรรถภาพผู้ป่วย"];
+const STEPS=[["ใส่แผ่นรองรองเท้า","ใส่เข้าไปในรองเท้าคู่ที่ต้องการสวมใส่ เซนเซอร์จะเริ่มตรวจจับแรงกดอัตโนมัติโดยไม่เกะกะ"],["เชื่อมต่อแอปฯ","เปิดแอปพลิเคชันบนมือถือเพื่อเชื่อมต่อสัญญาณบลูทูธ (BLE) กับแผ่นรองรองเท้า"],["ดูผลผ่านหน้าจอ","ตรวจสอบแผนภาพแรงกดและสถิติความสมดุลในการเดินได้ทันทีแบบเรียลไทม์"],["รับการแจ้งเตือน","ระบบจะแจ้งเตือนผ่านมือถือทันทีหากพบการลงน้ำหนักผิดปกติหรือเสี่ยงต่อการหกล้ม"],["เก็บข้อมูลบน Cloud","ข้อมูลถูกเก็บอัตโนมัติ เพื่อให้แพทย์หรือนักกายภาพบำบัดนำไปใช้ติดตามการรักษา"]];
+const APPS=[["stethoscope","ด้านการแพทย์และการฟื้นฟูสมรรถภาพทางกาย","Medical & Rehabilitation",[["การฟื้นฟูผู้ป่วยหลังผ่าตัด","ติดตามการลงน้ำหนักข้างที่ผ่าตัด (เช่น ผ่าตัดเข่า สะโพก หรือกระดูกขา) ว่าลงน้ำหนักได้ตามเกณฑ์การรักษาที่ปลอดภัยหรือไม่"],["การฟื้นฟูผู้ป่วยโรคหลอดเลือดสมอง","วัดความสมมาตรของการก้าวเดินระหว่างขาข้างปกติกับข้างที่อ่อนแรง เพื่อนำมาปรับโปรแกรมกายภาพบำบัดให้มีประสิทธิภาพสูงสุด"],["การดูแลผู้ป่วยพาร์กินสัน","ตรวจจับจังหวะการเดินก้าวสั้นถี่หรืออาการก้าวขาไม่ออกชั่วขณะ เพื่อประเมินการดำเนินไปของโรคและการตอบสนองต่อยา"]]],["heart-pulse","ด้านการดูแลและป้องกันอุบัติเหตุในผู้สูงอายุ","Elderly Care & Fall Prevention",[["การประเมินความเสี่ยงการล้ม","วิเคราะห์ค่าความผันแปรของการเดินและการเอียงของจุดศูนย์ถ่วงแรงกด เพื่อระบุและแจ้งเตือนความเสี่ยงก่อนเกิดการหกล้ม"],["ระบบเตือนภัยฉุกเฉินขณะใช้งานจริง","ส่งเสียงเตือนผ่านแอปพลิเคชันและแจ้งเตือนไปยังผู้ดูแลทันทีเมื่อระบบตรวจพบการล้มหรือเสียการทรงตัวที่ทันที"]]],["dumbbell","ด้านการกีฬาและวิทยาศาสตร์การกีฬา","Sports & Ergonomics",[["การวิเคราะห์ท่าวิ่งและการเดิน","วิเคราะห์ทิศทางการลงน้ำหนักเท้าขณะก้าวเดินหรือวิ่ง เพื่อช่วยป้องกันและลดโอกาสการเกิดอาการบาดเจ็บจากการซ้อมกีฬา"],["การออกแบบรองเท้าและการปรับบุคลิกภาพ","ใช้เป็นข้อมูลดิบให้ผู้เชี่ยวชาญสั่งตัดแผ่นรองรองเท้าเฉพาะบุคคล (Custom Orthotics) ให้รองรับสรีระเท้าของแต่ละคนได้อย่างเหมาะสม"]]]];
+const TEAM=[["นางสาวชลธิชา เหลาสิทธิ์","6805102006"],["นางสาวชัชนันท์ พรมมินทร์","6805102007"],["นายณัฐวัฒน์ ศรีอรุณเรืองชัย","6805102011"]];
+const CANVAS={w:518,h:1200};
+const LAYERS=[[1,12,40,484,234],[2,10,210,486,255],[3,9,398,488,401],[4,134,719,320,163],[5,46,810,397,210],[6,10,918,486,254]].map(([id,x,y,w,h])=>({id,x,y,w,h,src:`insole/insole-layer-${id}.webp`}));
+const P=(no,short,th,en,role,layer,side,ax,ay,ly)=>({no,short,th,en,role,layer,side,ax,ay,ly});
+const PARTS=[
+P("01","แผ่นรองฐาน","แผ่นรองฐานรองเท้า","Base Insole","เป็นโครงสร้างรองรับสรีระฝ่าเท้า ช่วยซับแรงกระแทกขณะเดิน และเป็นฐานยึดอุปกรณ์อิเล็กทรอนิกส์ทั้งหมด",1,"left",200,140,110),
+P("02","ซีลกันชื้น","ระบบซีลป้องกันความชื้นและแบคทีเรีย","Sweatproof & Anti-bacterial Coating","เป็นชั้นป้องกันน้ำและเหงื่อซึมเข้าสู่วงจรภายใน พร้อมช่วยยับยั้งการสะสมของแบคทีเรีย",2,"right",455,300,260),
+P("03","เซ็นเซอร์แรงกด","แผ่นฟิล์มเซ็นเซอร์วัดแรงกด","Force Sensors","เป็นตัวตรวจจับและวัดค่าปริมาณแรงกดใต้ฝ่าเท้าบริเวณส้นเท้าและปลายเท้า",3,"left",150,560,480),
+P("04","บลูทูธ (BLE)","ระบบส่งสัญญาณไร้สาย","Bluetooth Low Energy (BLE)","เป็นตัวเชื่อมต่อและส่งผ่านข้อมูลแรงกดแบบเรียลไทม์ไปยังแอปพลิเคชันบนสมาร์ทโฟน",3,"right",258,668,470),
+P("05","แบตเตอรี่","แบตเตอรี่","Power Supply","เป็นแหล่งจ่ายพลังงานไฟฟ้าให้กับระบบการทำงานและเซ็นเซอร์ทั้งหมดในแผ่นรองเท้า",4,"right",390,760,680),
+P("06","แผงวงจร (MCU)","แผงวงจรควบคุมและประมวลผลขนาดจิ๋ว","Microcontroller Unit","เป็นตัวประมวลผลและแปลงค่าสัญญาณอนาล็อกจากเซ็นเซอร์ให้เป็นข้อมูลดิจิทัล",4,"left",235,815,820),
+P("07","ฝาครอบบน","กล่องครอบแผงวงจรกันกระแทก (ฝาบน)","Protective Enclosure — Top Cover","เป็นเกราะป้องกันแผงวงจรควบคุมและแบตเตอรี่จากการบิดงอหรือแรงกระแทกภายนอก",5,"right",320,900,880),
+P("08","ฐานครอบล่าง","กล่องครอบแผงวงจรกันกระแทก (ฐานล่าง)","Protective Enclosure — Bottom Case","เป็นเกราะป้องกันแผงวงจรควบคุมและแบตเตอรี่จากการบิดงอหรือแรงกระแทกภายนอก",6,"right",330,1080,1070)];
+const EXT=[{no:"09",th:"แอปพลิเคชันแสดงผลบนสมาร์ทโฟน",en:"Mobile Application",d:"ทำหน้าที่เป็นหน้าจอแสดงผลแผนภาพแรงกด (Pressure Map) ค่าการทรงตัว และคอยแจ้งเตือนเมื่อเดินผิดปกติ",img:"insole/app_pressure_screen.jpg"},{no:"10",th:"ระบบคลาวด์จัดเก็บประวัติการเดิน",en:"Cloud Data Platform",d:"ทำหน้าที่เป็นฐานข้อมูลบันทึกและจัดเก็บสถิติการเดินย้อนหลัง เพื่อให้แพทย์ใช้ติดตามอาการทางไกลได้"}];
+
+/* static sections */
+$("#flow").innerHTML=FLOW.map((f,i)=>`<li><div class="fc"><span class="ico"><i data-lucide="${f[0]}"></i></span><div><p class="n mono cu">0${i+1}</p><p class="t">${f[1]}</p><p class="s">(${f[2]})</p><p class="th">${f[3]}</p></div></div>${i<4?'<i data-lucide="arrow-right" class="arr"></i>':''}</li>`).join("");
+$("#purposes").innerHTML=PURPOSES.map((p,i)=>`<article class="card hov"><span class="pix cu" style="font-size:30px">0${i+1}</span><p style="margin-top:12px;font-size:18px;line-height:1.6">${p}</p></article>`).join("");
+$("#steps").innerHTML=STEPS.map((s,i)=>`<li><span class="num ico mono">${i+1}</span><div class="card" style="padding:20px"><h3>${s[0]}</h3><p>${s[1]}</p></div></li>`).join("");
+$("#apps").innerHTML=APPS.map((a,i)=>`<article class="card hov app"><div style="display:flex;gap:12px;align-items:center"><span class="ico" style="width:44px;height:44px;border-radius:12px;font-size:20px"><i data-lucide="${a[0]}"></i></span><div><p class="mono cu" style="font-size:11px">0${i+1} · ${a[2]}</p><h3 style="font-weight:600;line-height:1.35">${a[1]}</h3></div></div><ul style="margin-top:4px">${a[3].map(t=>`<li><b>${t[0]}</b><span>${t[1]}</span></li>`).join("")}</ul></article>`).join("");
+$("#teamlist").innerHTML=TEAM.map((m,i)=>`<li class="card" style="padding:20px"><span class="ico mono">${i+1}</span><div><h3>${m[0]}</h3><p class="mono mut" style="font-size:14px">${m[1]}</p></div></li>`).join("");
+$("#extl").innerHTML=EXT.map(p=>`<li class="card"><p class="mono cu" style="font-size:14px">${p.no}</p><p style="margin-top:4px;font-weight:600">${p.th}</p><p class="mut" style="font-size:14px">(${p.en})</p><p style="margin-top:8px;font-size:14px;line-height:1.6;opacity:.75">${p.d}</p>${p.img?`<img src="${p.img}" alt="หน้าจอแอปพลิเคชันแสดงแผนผังแรงกดฝ่าเท้า ค่าการทรงตัว และจังหวะการเดิน">`:""}</li>`).join("");
+
+/* exploded view */
+const ev=$("#ev"),st=$("#st"),det=$("#det"),tog=$("#tog");
+const mql=matchMedia("(max-width:767px) and (orientation:portrait)");
+let S={open:false,mounted:false,exploded:false,labeled:false,active:null,selected:null,compact:false},timers=[],els={};
+const pct=(v,o)=>`${v/o*100}%`;
+function layout(c){const g=c?210:520,gap=c?30:70;return{W:CANVAS.w+g*2,H:1200,IMG_X:g,L:g-gap,R:g+CANVAS.w+gap,LW:g-gap-14}}
+function build(){
+  const c=S.compact,{W,H,IMG_X,L,R,LW}=layout(c);L_=layout(c);
+  st.style.aspectRatio=`${W} / ${H}`;
+  st.style.width=c?"100%":`min(100%, calc((100vh - 110px) * ${W/H}))`;
+  let h=`<div style="position:absolute;top:0;height:100%;left:${IMG_X/W*100}%;width:${CANVAS.w/W*100}%">`;
+  h+=LAYERS.map(l=>`<div class="ly" data-ly="${l.id}"><img draggable="false" alt="" src="${l.src}" style="left:${pct(l.x,CANVAS.w)};top:${pct(l.y,CANVAS.h)};width:${pct(l.w,CANVAS.w)};height:${pct(l.h,CANVAS.h)}"></div>`).join("");
+  h+=PARTS.map(p=>`<button class="mk" data-no="${p.no}" aria-label="${p.th}" style="left:${pct(p.ax,CANVAS.w)};top:${pct(p.ay,CANVAS.h)}">${c?`<span class="nm mono">${p.no}</span>`:`<span class="p"><b></b><s></s></span>`}</button>`).join("");
+  h+=`</div><svg viewBox="0 0 ${W} ${H}">`+PARTS.map(p=>{const ax=IMG_X+p.ax,e=p.side=="left"?L:R,end=p.side=="left"?e-10:e+10;return`<path data-no="${p.no}" pathLength="1" d="M ${ax} ${p.ay} L ${e} ${p.ly} L ${end} ${p.ly}"/>`}).join("")+`</svg>`;
+  h+=PARTS.map(p=>{const left=p.side=="left"?L-10-LW:R+10;return`<button class="lab ${p.side=="left"?"l":"r"} ${c?"cmp":""}" data-no="${p.no}" style="left:${left/W*100}%;width:${LW/W*100}%;top:${p.ly/H*100}%"><span class="a mono">${p.no}</span><span class="b">${c?p.short:p.th}</span><span class="c">(${p.en})</span><span class="d">${p.role}</span></button>`}).join("");
+  st.innerHTML=h;
+  st.querySelectorAll("[data-no]").forEach(e=>{const no=e.dataset.no;
+    if(!e.matches("path")){e.onmouseenter=()=>{S.active=no;upd()};e.onmouseleave=()=>{S.active=null;upd()};e.onclick=()=>{S.selected=S.selected==no?null:no;upd();if(S.selected&&S.compact)det.scrollIntoView({behavior:"smooth",block:"start"})}}});
+  lenIdx=0;upd();lucide.createIcons();
+}
+let L_,lenIdx;
+function upd(){
+  const focus=S.active??S.selected,aL=PARTS.find(p=>p.no==focus)?.layer,c=S.compact;
+  st.querySelectorAll(".ly").forEach((d,i)=>{const l=LAYERS[i],ctr=l.y+l.h/2,sh=S.exploded?0:((620-ctr)*.9)/CANVAS.h,dim=aL!==undefined&&aL!==l.id;
+    d.style.transform=`translateY(${sh*100}%)`;d.style.transitionDelay=S.exploded?`${i*70}ms`:`${(6-i)*40}ms`;d.style.zIndex=20-i;d.style.opacity=dim?.18:1;d.style.filter=dim?"grayscale(1)":"none"});
+  PARTS.forEach((p,i)=>{const on=focus==p.no,q=s=>st.querySelector(`${s}[data-no="${p.no}"]`),mk=q(".mk"),lab=q(".lab"),pa=q("path");
+    mk.classList.toggle("vis",S.labeled);mk.classList.toggle("on",on);mk.style.transitionDelay=S.labeled?`${i*90}ms`:"0ms";
+    lab.classList.toggle("vis",S.labeled);lab.classList.toggle("on",on);lab.style.transitionDelay=S.labeled?`${250+i*90}ms`:"0ms";
+    pa.classList.toggle("on",on);pa.style.strokeWidth=c?(on?3.5:2):(on?2.5:1.4);pa.style.strokeDashoffset=S.labeled?0:1;pa.style.transitionDelay=S.labeled?`${i*90}ms`:"0ms"});
+  const sel=PARTS.find(p=>p.no==S.selected);
+  det.innerHTML=sel?`<div class="card"><div class="row"><div><p class="mono cu" style="font-size:12px;text-transform:uppercase;letter-spacing:.25em">รายละเอียด ${sel.no}</p><h3 style="margin-top:4px;font-size:20px;font-weight:600;line-height:1.35">${sel.th}</h3><p class="mut" style="font-size:14px">(${sel.en})</p></div><button class="xs" id="xs" aria-label="ปิดรายละเอียด" style="display:grid;place-items:center"><i data-lucide="x"></i></button></div><dl style="margin-top:16px"><dt class="cu" style="font-size:14px;font-weight:600">หน้าที่</dt><dd style="margin:4px 0 0;line-height:1.6">${sel.role}</dd></dl></div>`:"";
+  if(sel){lucide.createIcons();$("#xs").onclick=()=>{S.selected=null;upd()}}
+  tog.textContent=S.exploded?"ประกอบกลับ":"กางชิ้นส่วน";
+}
+const T=(f,ms)=>timers.push(setTimeout(f,ms));
+function openEV(){timers.forEach(clearTimeout);timers=[];S.open=true;S.compact=mql.matches;ev.style.display="block";document.body.style.overflow="hidden";
+  if(!S.mounted){S.mounted=true;build()}else{S.compact!==L_.compact&&build()}
+  requestAnimationFrame(()=>requestAnimationFrame(()=>ev.classList.add("show")));
+  T(()=>{S.exploded=true;upd()},450);T(()=>{S.labeled=true;upd()},1500)}
+function closeEV(){timers.forEach(clearTimeout);timers=[];S.open=false;S.labeled=false;S.active=null;S.selected=null;ev.classList.remove("show");upd();
+  T(()=>{S.exploded=false;upd()},150);T(()=>{ev.style.display="none";document.body.style.overflow="";S.mounted=false},1300)}
+tog.onclick=()=>{S.labeled=false;S.exploded=!S.exploded;upd();if(S.exploded)T(()=>{S.labeled=true;upd()},1100)};
+$("#cls").onclick=closeEV;
+document.querySelectorAll("[data-open]").forEach(b=>b.onclick=openEV);
+document.addEventListener("keydown",e=>e.key==="Escape"&&S.open&&closeEV());
+lucide.createIcons();
+</script>
+</body>
+</html>
